@@ -1,0 +1,43 @@
+{
+  "chain": [
+    {
+      "timestamp": 1778174127737,
+      "transactions": [],
+      "previousHash": "0",
+      "nonce": 0,
+      "hash": "8cf347586d9ae3aa087a0ec11905b05cceabf72be0d921dbc17c0e29f325658c"
+    },
+    {
+      "timestamp": 1778174127747,
+      "transactions": [
+        {
+          "fromAddress": "-----BEGIN PUBLIC KEY-----\nMFYwEAYHKoZIzj0CAQYFK4EEAAoDQgAEIa6jn1EJLYkdCpp+YUfz1eFeInV++iGs\nGx38/QqA+GTseZLYKvipCBJCCHKwXiMCwabZJzuAcBKBb6O+tLxf9w==\n-----END PUBLIC KEY-----\n",
+          "toAddress": "-----BEGIN PUBLIC KEY-----\nMFYwEAYHKoZIzj0CAQYFK4EEAAoDQgAEOV9z4M83Fx67tD8BTZANpZ+wEOFpUy4B\nUoga2EmG5d5LQOMcVPWYLshQv7tXMsYcXWbocIt/GErNbQkBTOf8Jw==\n-----END PUBLIC KEY-----\n",
+          "amount": 100,
+          "timestamp": 1778174127739,
+          "signature": "30450220075566d094478210d30cc08ec153852a94c6b3b3f9a3503046f28288b82eef6a0221008ec98fb078b3b1f180f607175bd7fb521e5ce71ef2c7f9686ad16cb4968878fa"
+        },
+        {
+          "fromAddress": "-----BEGIN PUBLIC KEY-----\nMFYwEAYHKoZIzj0CAQYFK4EEAAoDQgAEOV9z4M83Fx67tD8BTZANpZ+wEOFpUy4B\nUoga2EmG5d5LQOMcVPWYLshQv7tXMsYcXWbocIt/GErNbQkBTOf8Jw==\n-----END PUBLIC KEY-----\n",
+          "toAddress": "-----BEGIN PUBLIC KEY-----\nMFYwEAYHKoZIzj0CAQYFK4EEAAoDQgAEIa6jn1EJLYkdCpp+YUfz1eFeInV++iGs\nGx38/QqA+GTseZLYKvipCBJCCHKwXiMCwabZJzuAcBKBb6O+tLxf9w==\n-----END PUBLIC KEY-----\n",
+          "amount": 50,
+          "timestamp": 1778174127741,
+          "signature": "3044022027026c44013351b54d02605ff0f2c126cde7c1f693dcf04faf48202779d6e762022026759434567059d40840769288e59ecb074de038b47801c5fdc1fd80fe1ae596"
+        },
+        {
+          "fromAddress": null,
+          "toAddress": "genesis-miner",
+          "amount": 100,
+          "timestamp": 1778174127747,
+          "signature": ""
+        }
+      ],
+      "previousHash": "8cf347586d9ae3aa087a0ec11905b05cceabf72be0d921dbc17c0e29f325658c",
+      "nonce": 303,
+      "hash": "00efc6bc5c295c9ee3881cb1b90356b86230ba05c9f3bcaee595a1b671764b74"
+    }
+  ],
+  "pendingTransactions": [],
+  "difficulty": 2,
+  "miningReward": 100
+}
