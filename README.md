@@ -2,81 +2,8 @@
 
 A blockchain implementation with a layered Express backend and a React frontend.
 
-> **For Applicants:** See [INSTRUCTIONS.md](./INSTRUCTIONS.md) for task requirements (2 tasks, 4–6 hours).
+> **For Applicants:** See [INSTRUCTIONS.md](./INSTRUCTIONS.md) for task requirements (2 tasks, 1–2 hours).
 > See [SETUP.md](./SETUP.md) for a quick-start guide.
-
----
-
-## Project Structure
-
-```
-hometask-blockchain/
-│
-├── config/
-│   └── index.js                  # Environment config (port, CORS, blockchain settings)
-│
-├── models/
-│   ├── blockchain.js             # Block, Transaction, Blockchain domain classes
-│   └── index.js                  # Singleton instance + demo data seeding
-│
-├── utils/
-│   ├── logger.js                 # Levelled logger (error / warn / info / debug)
-│   ├── response.js               # Unified sendSuccess / sendCreated / sendError helpers
-│   └── validator.js              # isValidAddress, isValidAmount, sanitizers
-│
-├── middleware/
-│   ├── cors.middleware.js        # CORS policy
-│   ├── logger.middleware.js      # Morgan HTTP request logger
-│   ├── errorHandler.middleware.js# Centralised error handler (must be last)
-│   ├── notFound.middleware.js    # 404 handler
-│   ├── validateRequest.middleware.js  # validateBody / validateParams factories
-│   └── rateLimit.middleware.js   # apiLimiter (100 req/min) + writeLimiter (20 req/min)
-│
-├── routes/
-│   ├── index.js                  # Aggregates all /api sub-routes
-│   ├── blockchain.routes.js      # /api/chain
-│   ├── transaction.routes.js     # /api/transactions
-│   ├── mining.routes.js          # /api/mine
-│   ├── balance.routes.js         # /api/balance
-│   ├── stats.routes.js           # /api/stats
-│   └── health.routes.js          # /health (no rate limit)
-│
-├── controllers/
-│   ├── blockchain.controller.js
-│   ├── transaction.controller.js
-│   ├── mining.controller.js
-│   ├── balance.controller.js
-│   └── stats.controller.js
-│
-├── src/                          # React frontend
-│   ├── api/
-│   │   ├── client.js             # Axios instance with request/response interceptors
-│   │   ├── endpoints.js          # All API URL constants
-│   │   └── blockchain.api.js     # Typed fetch functions (fetchChain, addTransaction…)
-│   ├── hooks/
-│   │   ├── useBlockchain.js      # Polls /api/chain + /api/stats, returns state
-│   │   └── usePolling.js         # Reusable interval-based polling hook
-│   ├── utils/
-│   │   ├── formatters.js         # truncateHash, formatTimestamp, formatAmount
-│   │   └── helpers.js            # isPositiveNumber, groupTransactionsByBlock, etc.
-│   ├── constants/
-│   │   └── index.js              # POLL_INTERVAL_MS, DEFAULT_MINER_ADDRESS, enums
-│   ├── components/
-│   │   ├── BlockchainViewer.js
-│   │   ├── TransactionForm.js
-│   │   ├── StatsPanel.js
-│   │   ├── Header.js
-│   │   └── ErrorBoundary.js      # React class error boundary
-│   ├── App.js
-│   └── index.js
-│
-├── blockchain.js                 # Backward-compat re-export → models/blockchain.js
-├── server.js                     # Entry point — wires middleware, routes, starts server
-├── .env.example                  # Template for environment variables
-└── package.json
-```
-
----
 
 ## Getting Started
 
@@ -235,23 +162,6 @@ PORT=3003 npm run dev
 - This is expected until you implement Task 2 (Data Persistence) from INSTRUCTIONS.md
 
 ---
-
-## Changes
-
-### Implemented Task 1 — Cryptographic Wallet System
-
-- created /api/wallets endpoint to generate new wallet addresses
-- implemented proper transaction signing and validation using ECDSA
-- updated frontend to support wallet creation and transaction signing
-- Added proper Documentation for the new features 
-
-
-### Implemented Task 2  — Blockchain Persistence
-- Added `persistence.service.js` to save/load blockchain state to/from `blockchain_data.json`
-- Updated `Blockchain` class to call `persistenceService.save(this)` after adding transactions and mining blocks
-- On server startup, load existing blockchain state if the file exists, otherwise start with a new chain
-- Added error handling for file read/write issues and invalid/corrupt data
-
 
 ## License
 

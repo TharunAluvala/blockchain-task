@@ -8,7 +8,7 @@ You have been given a working blockchain application with a professional layered
 Read the codebase before you start — understanding the existing structure is part of
 what we are evaluating.
 
-**Time budget: 4–6 hours.**
+**Time budget: 1–2 hours.**
 
 ---
 
@@ -108,26 +108,3 @@ the shape of the file in a JSDoc comment at the top of `persistence.service.js`.
 - [ ] Add a `## Changes` section to `README.md` describing what you built and any new env vars
 - [ ] Add JSDoc comments to every new function and class you write
 - [ ] Note any known limitations or trade-offs at the bottom of your `README.md` changes
-
----
-
-## Evaluation Criteria
-
-| Area | Weight | What we look at |
-|---|---|---|
-| **Correctness** | 35% | Does it work end-to-end? Are edge cases handled? |
-| **Architecture fit** | 30% | Does the new code follow the existing layered patterns? |
-| **Code quality** | 25% | Naming, readability, no dead code, proper error handling |
-| **Documentation** | 10% | JSDoc, README update, clear commit messages |
-
----
-
-## Resources
-
-- [Node.js crypto — generateKeyPairSync](https://nodejs.org/api/crypto.html#cryptogeneratekeypairsynctype-options)
-- [Node.js crypto — sign / verify](https://nodejs.org/api/crypto.html#cryptosignalgorithm-data-key-callback)
-- [Node.js fs/promises](https://nodejs.org/api/fs.html#fspromiseswritefilefile-data-options)
-
----
-
-**Good luck. We value clean, well-considered code over rushed, complete code.**
